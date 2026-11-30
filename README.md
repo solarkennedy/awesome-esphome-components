@@ -84,6 +84,8 @@ Components that have graduated to mainline, stopped building, or been abandoned 
 * [vistaECP](https://github.com/Dilbert66/esphome-components/tree/main/components/vista_alarm_panel): Control your Honeywell/Ademco Vista ECP security system.
 * [Nuki Lock](https://github.com/uriyacovy/ESPHome_nuki_lock): Seamless integration of Nuki Smartlocks into ESPHome / Home Assistant.
 * [TTLock](https://github.com/bazuchan/esphome-ttlock): This is a set of projects related to using TTLock locks locally with ESPHome
+* [bust4](https://github.com/sebo-b/bust4/tree/main/components/bust4): Control BusT4 gate and garage automations locally from Home Assistant: a cover with state and position, command buttons, the control unit's settings as entities and the radio receiver's remote keys as events, with a published protocol spec.
+* [Gate Console](https://github.com/sebo-b/bust4/tree/main/components/gate_console): Run a technician's web console for a BusT4 control unit and radio receiver on the ESP itself (status, commands, settings, diagnostics, remotes, a bus view), with no vendor app or cloud.
 
 ## Actuators
 
