@@ -66,6 +66,7 @@ Components that have graduated to mainline, stopped building, or been abandoned 
 * [HDMI-CEC](https://github.com/Palakis/esphome-native-hdmi-cec): Make your ESPHome device show up as a named device on your TV and talk to the rest of your living room over HDMI-CEC. Mainline `hdmi_cec` now covers basic send and receive; this adds the automatic replies (physical address, OSD name) and message decoding.
 * [MIoT](https://github.com/dhewg/esphome-miot): ESPHome components are designed for MIoT devices
 * [intercom](https://github.com/n-IA-hane/esphome-intercom): ESP32 intercoms and a provider or PBX trunk.
+* [Philips Olas](https://github.com/dirrgang/esphome-philips-olas): Control your Philips Olas ceiling fans and their lights over 433 MHz with a CC1101, and keep Home Assistant in sync with the original remotes.
   
 ## Light
 
