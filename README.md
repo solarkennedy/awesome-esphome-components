@@ -66,6 +66,7 @@ Components that have graduated to mainline, stopped building, or been abandoned 
 * [HDMI-CEC](https://github.com/Palakis/esphome-native-hdmi-cec): Make your ESPHome device show up as a named device on your TV and talk to the rest of your living room over HDMI-CEC. Mainline `hdmi_cec` now covers basic send and receive; this adds the automatic replies (physical address, OSD name) and message decoding.
 * [MIoT](https://github.com/dhewg/esphome-miot): ESPHome components are designed for MIoT devices
 * [intercom](https://github.com/n-IA-hane/esphome-intercom): ESP32 intercoms and a provider or PBX trunk.
+* [levoit](https://github.com/tuct/levoit/tree/main/components/levoit): Run Levoit air purifiers and humidifiers (Core, Vital, Everest Air, Sprout, Eleva 300X, OasisMist 450S, Superior 6000S…) locally over their MCU's reverse-engineered UART protocol, instead of the VeSync cloud, on the original ESP or an added one.
   
 ## Light
 
