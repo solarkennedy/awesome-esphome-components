@@ -118,6 +118,7 @@ Components that have graduated to mainline, stopped building, or been abandoned 
  
 ## Sniffer
 * [i2c_sniffer](https://github.com/hencou/esphome_components/tree/main/components/i2c_sniffer): Passively sniff traffic on an I²C bus.
+* [star_injector](https://github.com/tuct/alpstuga-esphome/tree/main/esphome/components/star_injector): Read a Sensirion SEN6x that another MCU polls (e.g. inside the IKEA ALPSTUGA) without adding bus traffic, and write a temperature offset into a free STAR slot between its polls. Mainline `sen6x` polls the sensor itself, so it can't share the bus with the stock firmware.
 
 ## Timer
 * [dynamic-on-time](https://github.com/hostcc/esphome-component-dynamic-on-time): Basically, it functions similar to time.on_time trigger, but allows changing the schedule dynamically.
