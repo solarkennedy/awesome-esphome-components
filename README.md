@@ -68,6 +68,7 @@ Components that have graduated to mainline, stopped building, or been abandoned 
 * [MIoT](https://github.com/dhewg/esphome-miot): ESPHome components are designed for MIoT devices
 * [intercom](https://github.com/n-IA-hane/esphome-intercom): ESP32 intercoms and a provider or PBX trunk.
 * [Philips Olas](https://github.com/dirrgang/esphome-philips-olas): Control your Philips Olas ceiling fans and their lights over 433 MHz with a CC1101, and keep Home Assistant in sync with the original remotes.
+* [levoit](https://github.com/tuct/levoit/tree/main/components/levoit): Run Levoit air purifiers and humidifiers (Core, Vital, Everest Air, Sprout, Eleva 300X, OasisMist 450S, Superior 6000S…) locally over their MCU's reverse-engineered UART protocol, instead of the VeSync cloud, on the original ESP or an added one.
   
 ## Light
 
