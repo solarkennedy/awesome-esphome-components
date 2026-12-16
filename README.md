@@ -31,6 +31,7 @@ Components that have graduated to mainline, stopped building, or been abandoned 
 * [ntp-server](https://github.com/tiehfood/esphome-gps-pps-ntp-server): Serve NTP time on your network from a GPS module with PPS.
 * [NUT Server](https://github.com/bullshit/esphome-components/tree/main/components/nut_server): Serve UPS status to Network UPS Tools (NUT) clients.
 * [SIP](https://github.com/n-IA-hane/esphome-voip-stack): ESPHome VoIP Stack
+* [SQL Server](https://github.com/tdslite/tdslite/tree/main/extras/esphome/components/sql_server): Store sensor readings in Microsoft SQL Server and show query results as sensors, straight from an ESP32, optionally over TLS. No MQTT broker or gateway in between.
   
 ## Bluetooth/BLE
 
