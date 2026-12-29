@@ -104,6 +104,7 @@ Components that have graduated to mainline, stopped building, or been abandoned 
 
 * [omron](https://github.com/dzikus/esphome-omron): Pull blood pressure readings out of an Omron BLE cuff's memory, with no Omron cloud account and no phone app.
 * [oclean](https://github.com/dzikus/esphome-oclean): Battery, dock state and buffered brushing sessions from an Oclean BLE toothbrush, plus brushing mode, language and brush-head reminder control.
+* [Concept2 PM5](https://github.com/skitchbeatz/concept2-esphome): Read live telemetry, stroke biomechanics, end-of-workout summaries, battery, and lifetime odometer from Concept2 RowErg, SkiErg, and BikeErg monitors over BLE, plus sync the PM5 clock and program workouts via CSAFE.
 
 ## Misc Appliances
 
