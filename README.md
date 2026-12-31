@@ -70,6 +70,10 @@ Components that have graduated to mainline, stopped building, or been abandoned 
 * [Philips Olas](https://github.com/dirrgang/esphome-philips-olas): Control your Philips Olas ceiling fans and their lights over 433 MHz with a CC1101, and keep Home Assistant in sync with the original remotes.
 * [levoit](https://github.com/tuct/levoit/tree/main/components/levoit): Run Levoit air purifiers and humidifiers (Core, Vital, Everest Air, Sprout, Eleva 300X, OasisMist 450S, Superior 6000S…) locally over their MCU's reverse-engineered UART protocol, instead of the VeSync cloud, on the original ESP or an added one.
   
+## Audio
+
+* [Kanti TTS](https://github.com/kantiai/kanti-tts-esphome/tree/main/components/kanti_tts): Make an ESP32-S3 say any English text through an ESPHome speaker with the voice running on the chip, where mainline only plays speech that a server made.
+
 ## Light
 
 * [xiaomi_bslamp2](https://github.com/mmakaay/esphome-xiaomi_bslamp2): Integrate with your Xiaomi Mijia Bedside Lamp v2.
