@@ -38,6 +38,7 @@ Components that have graduated to mainline, stopped building, or been abandoned 
 * [OpenHaystack](https://github.com/barrenechea/esphome-config-files/tree/main/components/openhaystack): Puts your ESPHome device onto the Apple Find My network ([blog](https://www.barrenechea.cl/en/projects/openhaystack-esphome/)).
 * 💤 [BLE Keyboard](https://github.com/dmamontov/esphome-blekeyboard): Make your ESPHome device a virtual BLE keyboard.
 * [BLE ADV](https://github.com/aronsky/esphome-components/tree/main/components/ble_adv_controller): ESPHome for various Chinese lamps that are controlled via BLE advertising
+* [Anker SOLIX](https://github.com/charlesg3/esphome-anker-solix): Read an Anker SOLIX C1000 Gen 2 power station over Bluetooth: battery %, power in and out, per-port output, temperature. No Anker account. Protocol from [SolixBLE](https://github.com/flip-dots/SolixBLE).
   
 ## Electricity Sensors
 
